@@ -1,0 +1,16 @@
+[package]
+name = "aoc2026"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[features]
+scaffold = []
+
+# Keep the copyable template out of normal `cargo test` runs: its `todo!()`
+# placeholders are intentionally incomplete.
+[[bin]]
+name = "day_XX_scaffold"
+path = "src/bin/day_XX_scaffold.rs"
+required-features = ["scaffold"]

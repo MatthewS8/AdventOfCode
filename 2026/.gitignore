@@ -1,0 +1,4 @@
+/target/
+
+# Puzzle inputs are personal Advent of Code data.
+/inputs/*.txt
