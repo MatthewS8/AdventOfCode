@@ -12,10 +12,7 @@ fn part1(input: &str) -> u64 {
 
     entries.sort_unstable_by(|a, b| b.1.cmp(a.1));
 
-    entries.iter()
-    .take(3)
-    .map(|(key, _)| **key)
-    .product()    
+    entries.iter().take(3).map(|(key, _)| **key).product()
 }
 
 fn part2(input: &str) -> u64 {
@@ -29,10 +26,7 @@ fn part2(input: &str) -> u64 {
 
     entries.sort_unstable_by(|a, b| b.1.cmp(a.1));
 
-    entries.iter().rev()
-    .take(3)
-    .map(|(key, _)| **key)
-    .product()
+    entries.iter().rev().take(3).map(|(key, _)| **key).product()
 }
 
 fn main() {
