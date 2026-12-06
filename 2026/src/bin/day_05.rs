@@ -1,4 +1,4 @@
-use std::{collections::HashSet, ops::Shr};
+use std::collections::HashSet;
 
 use aoc2026::utils::{read_input, run_part};
 
